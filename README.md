@@ -33,6 +33,7 @@
 - **[Clay](https://clay.com)** — Enrich leads from 75+ data sources; build dynamic prospect tables.
 - **[Apollo](https://apollo.io)** — Lead database + sequencing with 275M+ contacts.
 - **[Hunter.io](https://hunter.io)** — Email finder and verifier for any domain.
+- **[FairValid](https://fairvalid.com/)** — Verify email lists and find verified work emails through a web workspace, API or hosted MCP.
 - **[Crunchbase](https://crunchbase.com)** — Funding signals, company growth, hiring trends.
 - **[LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions)** — Advanced lead/account search with intent signals.
 - **[Clearbit](https://clearbit.com)** — B2B data enrichment API.
