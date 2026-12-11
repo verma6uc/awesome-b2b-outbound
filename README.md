@@ -123,6 +123,7 @@ We help [ICP] with [specific pain]. Worth a quick chat?
 - **[Kaspr](https://kaspr.io)** — LinkedIn phone number and email finder.
 - **[People Data Labs](https://peopledatalabs.com)** — B2B data API for enrichment at scale.
 - **[Datagma](https://datagma.com)** — Real-time email and phone enrichment.
+- **[Leadsets](https://www.leadsets.ai)** — B2B people and company data for AI agents over MCP and REST API.
 
 ## Sequencing & Automation
 
