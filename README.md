@@ -114,6 +114,7 @@ We help [ICP] with [specific pain]. Worth a quick chat?
 - **[11x](https://11x.ai)** — AI SDR that books meetings autonomously.
 - **[Artisan](https://artisan.co)** — AI BDR "Ava" for outbound prospecting.
 - **[Persana AI](https://persana.ai)** — AI-powered lead enrichment and sequencing.
+- **[Lead Scorer MCP](https://lead-scorer.com/mcp-server)** — Hosted OAuth connector for qualifying prospects against offer-specific criteria, preparing outreach drafts for review, and tracking sales opportunities. Free CRM and standard MCP access.
 - **[AI SDR Tools Comparison](https://github.com/verma6uc/ai-sdr-tools-2026)** — Full comparison of MachGTM, 11x, Artisan, Apollo, Clay, Instantly.
 
 ## Data & Enrichment
