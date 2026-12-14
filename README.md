@@ -115,6 +115,7 @@ We help [ICP] with [specific pain]. Worth a quick chat?
 - **[Artisan](https://artisan.co)** — AI BDR "Ava" for outbound prospecting.
 - **[Persana AI](https://persana.ai)** — AI-powered lead enrichment and sequencing.
 - **[AI SDR Tools Comparison](https://github.com/verma6uc/ai-sdr-tools-2026)** — Full comparison of MachGTM, 11x, Artisan, Apollo, Clay, Instantly.
+- **[Revenue Scout MCP](https://revenuescout.ai/product/agents)** — Hosted prospecting connector for reviewing public buying conversations and their source evidence from a supported agent client.
 
 ## Data & Enrichment
 
