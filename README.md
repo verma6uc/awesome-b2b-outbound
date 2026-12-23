@@ -126,6 +126,7 @@ We help [ICP] with [specific pain]. Worth a quick chat?
 
 ## Sequencing & Automation
 
+- **[Autotouch AI](https://www.autotouch.ai)** — AI-first sales engagement platform with Research Tables, 5-provider verified email/mobile enrichment, multichannel sequences (email, LinkedIn, 6-line parallel dialer), 2-way Attio/HubSpot sync, and hosted MCP.
 - **[Outreach](https://outreach.io)** — Enterprise sales execution platform.
 - **[Salesloft](https://salesloft.com)** — Revenue workflow platform.
 - **[Reply.io](https://reply.io)** — Multichannel outbound sequences.
